@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "charity_footprint") (type "KiCad") (uri "/home/andrew-donnelly/kicad/libraries/charity_footprint.pretty") (options "") (descr ""))
+)
